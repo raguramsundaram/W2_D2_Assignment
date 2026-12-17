@@ -1,0 +1,65 @@
+{
+  "subject": {
+    "description": "A Tamil woman preparing traditional Pongal in a clay pot",
+    "age": 26,
+    "attire": "Traditional maroon handloom cotton saree with mustard border",
+    "appearance": "Natural appearance, braided hair with jasmine flowers, simple gold earrings",
+    "action": "Sitting beside a traditional wood-fired stove and preparing Pongal"
+  },
+  "setting": {
+    "place": "Rural village near Erode, Kongu Nadu, Tamil Nadu",
+    "era": "January 2026",
+    "festival": "Thai Pongal",
+    "time_of_day": "Evening golden hour",
+    "architecture": "Traditional Tamil village house with terracotta tiled roof, wooden pillars and red oxide courtyard",
+    "cultural_elements": [
+      "White rice flour kolam",
+      "Fresh sugarcane stalks",
+      "Traditional clay Pongal pot",
+      "Fresh turmeric leaves tied around the pot",
+      "Wood-fired stove"
+    ]
+  },
+  "lighting": {
+    "source": "Natural sunlight",
+    "quality": "Soft and realistic",
+    "direction": "Side lighting",
+    "temperature": "Naturally adapted to the specified time of day"
+  },
+  "camera": {
+    "shot": "Close-up shot of the woman's face and Pongal pot",
+    "lens": "35mm",
+    "angle": "Eye level",
+    "focus": "Main subject and culturally relevant surroundings"
+  },
+  "palette": [
+    "Terracotta",
+    "Deep maroon",
+    "Mustard yellow",
+    "Natural green",
+    "Warm ivory",
+    "Earthy brown"
+  ],
+  "style": "Photorealistic cinematic documentary photography, natural skin texture, authentic Tamil rural atmosphere, subtle film grain, realistic colours",
+  "aspect_ratio": "16:9",
+  "avoid": [
+    "North Indian architecture",
+    "Lehenga or bridal costume",
+    "Modern kitchen appliances",
+    "Artificial festival decorations",
+    "Excessive jewellery",
+    "Oversaturated colours",
+    "Artificial skin smoothing",
+    "Distorted hands",
+    "Extra fingers",
+    "Cartoon appearance",
+    "Text",
+    "Watermarks"
+  ],
+  "motion": {
+    "subject_motion": "Gentle natural stirring and a soft smile",
+    "environment_motion": "Rising steam, flickering fire and gently moving sugarcane leaves",
+    "camera_move": "Slow cinematic push-in",
+    "duration_seconds": 5
+  }
+}
